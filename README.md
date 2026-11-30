@@ -1,3 +1,4 @@
 ## Hi there 👋
 
-![GitHub Stats Card](https://ghstats.dev/api/card?username=zulfio&theme=nightowl)
+[![Zulfio GitHub stats](https://github-readme-stats.vercel.app/api?username=zulfio)](https://github.com/anuraghazra/github-readme-stats)
+
